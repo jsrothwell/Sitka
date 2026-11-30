@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { PageHeader } from "@/site/docs/PageHeader";
 import { PropsTable } from "@/site/docs/PropsTable";
+import { PlatformTabs } from "@/components/ui/PlatformTabs";
 
 export const metadata: Metadata = { title: "Chip" };
 
@@ -286,6 +287,120 @@ export default function ChipPage() {
             </div>
           ))}
         </div>
+      </section>
+
+      {/* ── Tag editor ───────────────────────────────── */}
+      <section className="mb-12">
+        <h2 className="text-[20px] font-semibold text-[rgb(var(--text-primary))] mb-2">Tag editor</h2>
+        <p className="text-[14px] text-[rgb(var(--text-secondary))] mb-5">
+          Input chips plus a field and a row of suggestion chips, for editing a list of strings (skills, must-haves, dealbreakers).
+          Generalized from TalentFlo <code className="text-[12px]">TagEditor</code>.
+        </p>
+        <ul className="space-y-2 text-[14px] text-[rgb(var(--text-secondary))] mb-6">
+          {[
+            "Order: current tags as dismissible input chips, then the field with an Add button, then suggestions.",
+            "Enter or Add commits. Split on commas, so pasting “Swift, SwiftUI, CloudKit” adds three tags.",
+            "De-duplicate case-insensitively: “swiftui” is not added when “SwiftUI” exists. Keep the first spelling.",
+            "Suggestions are suggestion chips with a + icon, scrolling horizontally on one line; hide the ones already added.",
+            "A list with special meaning (dealbreakers) can carry an icon on every chip, so a tag means the same thing in the editor and in read-only views.",
+          ].map((item) => (
+            <li key={item} className="flex gap-2">
+              <span className="text-[rgb(var(--accent-text))] mt-0.5">→</span>
+              {item}
+            </li>
+          ))}
+        </ul>
+        <PlatformTabs
+          code={{
+            react: {
+              filename: "TagEditor.tsx",
+              code: `export function TagEditor({ tags, onChange, suggestions = [], label }: {
+  tags: string[]; onChange: (tags: string[]) => void; suggestions?: string[]; label: string;
+}) {
+  const [draft, setDraft] = useState("");
+  const has = (list: string[], t: string) => list.some((x) => x.toLowerCase() === t.toLowerCase());
+  const commit = () => {
+    const next = [...tags];
+    for (const part of draft.split(",").map((p) => p.trim()).filter(Boolean)) if (!has(next, part)) next.push(part);
+    onChange(next);
+    setDraft("");
+  };
+  return (
+    <div className="flex flex-col gap-2">
+      <ul aria-label={label} className="flex flex-wrap gap-1.5">
+        {tags.map((t) => <li key={t}><Chip variant="input" label={t} onDismiss={() => onChange(tags.filter((x) => x !== t))} /></li>)}
+      </ul>
+      <div className="flex gap-2">
+        <Input aria-label={\`Add \${label}\`} value={draft} onChange={(e) => setDraft(e.target.value)}
+               onKeyDown={(e) => e.key === "Enter" && (e.preventDefault(), commit())} />
+        <Button variant="secondary" disabled={!draft.trim()} onClick={commit}>Add</Button>
+      </div>
+      <div className="flex gap-1.5 overflow-x-auto">
+        {suggestions.filter((s) => !has(tags, s)).map((s) =>
+          <Chip key={s} variant="suggestion" label={s} leadingIcon={<Plus size={12} />} aria-label={\`Add \${s}\`} onClick={() => onChange([...tags, s])} />)}
+      </div>
+    </div>
+  );
+}`,
+            },
+            html: {
+              filename: "tag-editor.html",
+              code: `<div class="tag-editor">
+  <ul class="tag-editor__tags" aria-label="Skills">
+    <li class="chip chip--input">SwiftUI <button aria-label="Remove SwiftUI">×</button></li>
+  </ul>
+  <div class="tag-editor__field">
+    <input aria-label="Add skills" placeholder="Add…">
+    <button>Add</button>
+  </div>
+  <div class="tag-editor__suggestions">
+    <button class="chip chip--suggestion" aria-label="Add CloudKit">+ CloudKit</button>
+  </div>
+</div>`,
+            },
+            swift: {
+              filename: "TagEditor.swift",
+              code: `struct TagEditor: View {
+    @Binding var tags: [String]
+    var placeholder = "Add…"
+    var suggestions: [String] = []
+    @State private var draft = ""
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            FlowLayout {                                   // wrapping row
+                ForEach(tags, id: \\.self) { tag in
+                    SitkaChip(label: tag, isDismissible: true) { tags.removeAll { $0 == tag } }
+                }
+            }
+            HStack {
+                TextField(placeholder, text: $draft).onSubmit(commit)
+                Button("Add", action: commit).disabled(draft.trimmingCharacters(in: .whitespaces).isEmpty)
+            }
+            let remaining = suggestions.filter { s in !tags.contains { $0.caseInsensitiveCompare(s) == .orderedSame } }
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 6) {
+                    ForEach(remaining, id: \\.self) { s in
+                        Button { tags.append(s) } label: { SitkaChip(label: s, icon: "plus") }
+                            .buttonStyle(.plain)
+                            .accessibilityLabel("Add \\(s)")
+                    }
+                }
+            }
+        }
+    }
+
+    private func commit() {
+        for part in draft.split(separator: ",").map({ $0.trimmingCharacters(in: .whitespaces) }) where !part.isEmpty
+            && !tags.contains(where: { $0.caseInsensitiveCompare(part) == .orderedSame }) {
+            tags.append(part)
+        }
+        draft = ""
+    }
+}`,
+            },
+          }}
+        />
       </section>
 
       {/* ── Props ────────────────────────────────────── */}

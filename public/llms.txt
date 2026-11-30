@@ -1,6 +1,6 @@
 # Sitka Design System
 
-> Cross-platform design system (web, iOS, macOS, Android, visionOS), version 1.13.0. Tokens live in W3C DTCG JSON and are generated for CSS, TypeScript, React Native, Compose and Swift. React components ship as `sitka-ui`; Swift tokens ship as the `SitkaTokens` Swift package.
+> Cross-platform design system (web, iOS, macOS, Android, visionOS), version 1.14.0. Tokens live in W3C DTCG JSON and are generated for CSS, TypeScript, React Native, Compose and Swift. React components ship as `sitka-ui`; Swift tokens ship as the `SitkaTokens` Swift package.
 
 Rules for generating code with Sitka:
 - Use tokens, never raw colours: CSS `rgb(var(--token))`, Swift `Color.sitka(\.token)`. Status colours as text use `--status-*-text`; text on the accent uses `--on-accent`.
@@ -113,6 +113,7 @@ Rules for generating code with Sitka:
 - [Avatar](https://jsrothwell.github.io/Sitka/components/avatar/): User representation with image, initials fallback, five sizes, and four status indicators. AvatarGroup stacks multiple avatars with an overlap ring.
 - [Brand Logo](https://jsrothwell.github.io/Sitka/components/brand-logo/): A URL image → icon → initials fallback chain for external entities — job sources, integrations, and companies — where a reliable logo isn't guaranteed at render time.
 - [Table](https://jsrothwell.github.io/Sitka/components/table/): Structured data display with sortable column headers, striped rows, three density settings, and optional column borders. Composed from semantic sub-components.
+- [Description List](https://jsrothwell.github.io/Sitka/components/description-list/): Label–value rows for read-only facts: an optional icon column, the label, and a trailing value. Empty values show a tertiary em dash so missing data is visible without looking like data.
 - [Data Grid](https://jsrothwell.github.io/Sitka/components/data-grid/): A feature-rich table with column sorting, per-column filtering, row selection with an indeterminate header checkbox, custom cell rendering, and client-side pagination.
 - [Progress Bar](https://jsrothwell.github.io/Sitka/components/progress-bar/): Non-interactive progress indicator. Communicates completion, health, or utilization through a filled track. Four semantic variants, three sizes, and an indeterminate shimmer mode.
 - [KPI Tile](https://jsrothwell.github.io/Sitka/components/kpi-tile/): Dashboard metric card. Surfaces a single number with context — icon well, trend delta, optional progress bar, and semantic variant colouring. Composes Card, Badge, and Progress Bar primitives.
@@ -180,6 +181,7 @@ Rules for generating code with Sitka:
 - [Community Report & Confirm](https://jsrothwell.github.io/Sitka/patterns/community-reports/): A two-part loop for crowdsourced data: a one-tap report picker sized for glanceable use, and a 'still there?' confirmation card that asks the next person to verify. Together they keep shared reports fresh without anyone typing.
 - [Decaying Status](https://jsrothwell.github.io/Sitka/patterns/decaying-status/): A status that loses confidence over time instead of flipping instantly. Built for crowdsourced or sensor signals that go stale — a reported-taken parking block, a 'still in stock' report, a last-seen presence dot — where showing old data at full strength would mislead.
 - [Score Explainer](https://jsrothwell.github.io/Sitka/patterns/score-explainer/): A letter-grade pill for computed scores, paired with an 'explain this score' breakdown that itemizes each contributing signal. Use it anywhere an algorithm judges something on someone's behalf — risk, fit, health, trust — so the verdict is never a black box.
+- [Fit Check](https://jsrothwell.github.io/Sitka/patterns/fit-check/): Compares a record against a set of requirements and flags every conflict at one of three severities (dealbreaker, warning, confirm) with a sentence explaining why. One summary badge per row; the list ranks fewest dealbreakers first.
 - [Sync Status](https://jsrothwell.github.io/Sitka/patterns/sync-status/): A single indicator for background sync in two densities — icon-only for toolbars, icon + label for settings — backed by an explicit 'stalled' state and a troubleshooting path that ends in a previewable diagnostic report. For any local-first app that syncs through iCloud, Wi-Fi peers, or a server.
 - [Inline Live Check](https://jsrothwell.github.io/Sitka/patterns/live-check/): Advisory feedback that appears beside a form while someone types, once there's enough input to judge — explaining each concern in a plain sentence rather than a score or an error. Unlike validation, it never blocks saving.
 - [Rating Prompt Moments](https://jsrothwell.github.io/Sitka/patterns/rating-prompt/): When to ask for an App Store rating: only right after a moment of genuine success that happened during this session, at most once per version, and never near friction. Small rules, measurable effect on rating quality.
@@ -200,6 +202,7 @@ Rules for generating code with Sitka:
 - [Chat & Conversation](https://jsrothwell.github.io/Sitka/patterns/chat/): Pattern for AI assistant and human conversation interfaces.
 - [Collaboration & Sharing](https://jsrothwell.github.io/Sitka/patterns/collaboration/): Enable teamwork through real-time interaction patterns, presence indicators, and seamless content distribution across platforms and devices.
 - [Share Card](https://jsrothwell.github.io/Sitka/patterns/share-card/): A fixed-size, branded image summarizing an achievement, offered at the moment of celebration and built only from aggregate numbers — so it's safe to post publicly without editing. Turns a private milestone into organic word of mouth without exposing anyone's data.
+- [Record Handoff](https://jsrothwell.github.io/Sitka/patterns/record-handoff/): Send a record from one person's app to another's with no server: the data rides inside a link fragment or a file. The sender picks what to include; the receiver sees a confirm step that matches existing records and merges without overwriting their own data.
 - [Media Player](https://jsrothwell.github.io/Sitka/patterns/media-player/): Audio and video player UI patterns — play/pause, scrubber, volume, track list, and full-screen controls. These patterns cover the visual layer; wire them to a real audio/video element or AVPlayer in production.
 
 ## How-tos

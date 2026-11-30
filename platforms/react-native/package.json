@@ -1,6 +1,6 @@
 {
   "name": "sitka-react-native",
-  "version": "1.13.0",
+  "version": "1.14.0",
   "description": "Sitka Design System for React Native — AI-native, glass-aesthetic tokens and components for iOS and Android.",
   "main": "lib/index.ts",
   "types": "lib/types.ts",

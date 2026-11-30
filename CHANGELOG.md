@@ -7,6 +7,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.14.0] - 2026-11-29
+
+Pattern pass over TalentFlo (one new component, two new patterns, two updates) and the green accent in `tokens.json`. Full findings in `docs/audits/TALENTFLO_AUDIT_2026-11-29.md`.
+
+### Added
+
+#### New Components
+- **Description List** (`/components/description-list`): icon, label and trailing value rows for read-only facts. Empty values show a tertiary em dash, spoken as "Not set" (TalentFlo `FactRow`).
+
+#### New Patterns
+- **Fit Check** (`/patterns/fit-check`): compares a record against requirements and flags each conflict as dealbreaker, warning or confirm, with one sentence saying why. One worst-severity badge per row; lists rank fewest dealbreakers first (TalentFlo `ConflictEngine`).
+- **Record Handoff** (`/patterns/record-handoff`): share a record with no server, inside a link fragment (JSON → zlib → base64url) or a typed file. The sender chooses what to include; the receiver confirms, matched by email or GitHub username, and the merge fills blanks without overwriting their notes. Covers the TalentFlo ↔ JobFlo handoff.
+
+#### Updated
+- **Chip**: new Tag editor section. Comma paste, case-insensitive de-duplication, and suggestion chips that hide values already added (TalentFlo `TagEditor`).
+- **Review Sweep**: new threshold dashboard variant. A segmented threshold with counts, "Never logged" rows and a one-tap prefilled check-in (TalentFlo Pulse).
+
+#### Audit
+- `docs/audits/TALENTFLO_AUDIT_2026-11-29.md`. Four token findings are left open: TalentFlo's indigo brand hue, a dedicated dealbreaker rose, raw Tailwind status hex values, and system colours in the language bar. No token changes for these.
+
 ### Changed
 - **The accent is green in `tokens.json`.** `accent` and dark `accentText` now reference `brand.500` (`#34a865`); `accentSubtle`, `accentMuted` and light `accentText` (`#166e3c`) use the green values the docs site already showed. `brandUser` defaults to `brand.500`. Generated Swift, Figma variables, the OKLCH CSS, React Native, Android Compose, the TS tokens and the ESLint plugin all follow. `brand.cyan` stays in the palette.
 - The docs site's separate green "brand layer" in `globals.css` is gone: `tokens.json` now produces the same colours, so the live site looks the same.
