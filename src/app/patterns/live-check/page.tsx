@@ -155,7 +155,6 @@ export default function LiveCheckPage() {
     <div>
       <PageHeader
         title="Inline Live Check"
-        badge="New"
         description="Advisory feedback that appears beside a form while someone types, once there's enough input to judge — explaining each concern in a plain sentence rather than a score or an error. Unlike validation, it never blocks saving."
       />
       <SourceNote sources={[{ app: "JobFlo", file: "Shared/Views/ListingCheckCard.swift" }]} />

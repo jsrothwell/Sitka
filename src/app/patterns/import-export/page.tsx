@@ -460,7 +460,6 @@ export default function ImportExportPage() {
       <PageHeader
         title="Import / Export"
         description="A data import flow with a glass-surfaced drop zone, progress states, and results summary — plus a structured export flow with format and field selection."
-        badge="New"
       />
 
       <section className="mb-12">

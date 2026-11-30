@@ -162,7 +162,6 @@ export default function ImageCropPage() {
     <div>
       <PageHeader
         title="Image Crop"
-        badge="New"
         description="A single, fixed-ratio crop step after picking or capturing a photo: drag to reposition, pinch to zoom, one 'Use Photo'. Deliberately not a photo editor — the ratio is locked to the tile the image will appear in, so every result fits."
       />
       <SourceNote sources={[{ app: "scanflo", file: "DesignTokens/ThumbnailCropView.swift" }]} />

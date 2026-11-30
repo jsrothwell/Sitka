@@ -498,7 +498,6 @@ export default function KanbanPage() {
       <PageHeader
         title="Kanban Board"
         description="A horizontal multi-column board for visualising and managing work items through stages. Composes Card, Badge, and drag-and-drop primitives."
-        badge="New"
       />
 
       <section className="mb-12">

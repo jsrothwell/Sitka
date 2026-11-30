@@ -110,7 +110,6 @@ export default function CarPlayPage() {
     <div>
       <PageHeader
         title="CarPlay Templates"
-        badge="New"
         description="Designing for CarPlay means designing the information, not the pixels: apps fill a small set of system templates and the car draws them. This page covers the parking-app structure — a short root list, a point-of-interest map of up to 12 options, and a hand-off to a maps app for directions — and the constraints that shape it."
       />
       <SourceNote

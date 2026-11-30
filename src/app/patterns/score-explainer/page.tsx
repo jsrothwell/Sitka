@@ -183,7 +183,6 @@ export default function ScoreExplainerPage() {
     <div>
       <PageHeader
         title="Score Explainer"
-        badge="New"
         description="A letter-grade pill for computed scores, paired with an 'explain this score' breakdown that itemizes each contributing signal. Use it anywhere an algorithm judges something on someone's behalf — risk, fit, health, trust — so the verdict is never a black box."
       />
       <SourceNote

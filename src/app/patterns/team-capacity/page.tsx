@@ -326,7 +326,6 @@ export default function TeamCapacityPage() {
       <PageHeader
         title="Team Capacity Grid"
         description="A responsive grid of member utilization cards, each showing an arc gauge, hours logged versus capacity, and a status badge. Composes the Gauge component. Reference: Warren's TeamUtilizationSection."
-        badge="New"
       />
 
       <section className="mb-12">

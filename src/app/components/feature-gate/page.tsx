@@ -610,7 +610,6 @@ export default function FeatureGatePage() {
       <PageHeader
         title="Feature Gate"
         description="Locks premium content behind a glass overlay and provides a path to upgrade. Reuses surface and accent tokens; no new tokens required."
-        badge="New"
       />
 
       <section className="mb-10">

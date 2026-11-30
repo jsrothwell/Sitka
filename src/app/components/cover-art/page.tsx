@@ -189,7 +189,6 @@ export default function CoverArtPage() {
     <div>
       <PageHeader
         title="Cover Art"
-        badge="New"
         description="Artwork for a catalog item at its natural shape — 2:3 for books and films, square for albums — with a designed typographic cover when there's no image, so a missing cover looks like part of the collection instead of a broken thumbnail."
       />
       <SourceNote

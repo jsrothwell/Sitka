@@ -189,7 +189,6 @@ export default function ReviewSweepPage() {
     <div>
       <PageHeader
         title="Review Sweep"
-        badge="New"
         description="A short, guided pass through everything that needs a decision — overdue follow-ups, stale items, upcoming deadlines — where every row resolves with one tap. Turns passive alerts into a recurring habit that keeps the underlying data honest."
       />
       <SourceNote sources={[{ app: "JobFlo", file: "Shared/Views/WeeklyReviewSheet.swift" }, { app: "TalentFlo", file: "Features/Pulse/PulseView.swift" }]} />

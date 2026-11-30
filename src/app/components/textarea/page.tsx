@@ -154,7 +154,6 @@ export default function TextareaPage() {
   return (
     <div>
       <PageHeader
-        badge="New"
         title="Textarea"
         description="A multi-line text input following the same conventions as Input — labels, helper text, error states, and three sizes."
       />

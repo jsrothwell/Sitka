@@ -632,7 +632,6 @@ export default function GhostEmployerPage() {
       <PageHeader
         title="Ghost Employer Tracking"
         description="The Skaro system surfaces employers with a history of going silent after interviews. A compact badge overlays job cards; an expandable banner on the detail screen provides context and a follow-up CTA. An opt-in toggle in Settings lets users contribute anonymous domain signals to the shared registry."
-        badge="New"
       />
 
       {/* Preview */}

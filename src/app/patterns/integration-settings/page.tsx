@@ -409,7 +409,6 @@ export default function IntegrationSettingsPage() {
       <PageHeader
         title="Integration Settings"
         description="A list of third-party service cards with connection status, sync health, and an inline auth flow. Composes Card, Badge, and Form components. Reference: Warren's Slack, Teams, and Harvest settings views."
-        badge="New"
       />
 
       <section className="mb-12">

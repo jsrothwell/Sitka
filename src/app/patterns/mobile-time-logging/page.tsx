@@ -1224,7 +1224,6 @@ export default function MobileTimeLoggingPage() {
       <PageHeader
         title="Mobile Time Logging"
         description="Patterns for time-tracking mobile apps: a branded dark header with embedded week stats, a live active-timer card, grouped log lists with project color rails, and a sync-status system."
-        badge="New"
       />
 
       {/* Preview */}

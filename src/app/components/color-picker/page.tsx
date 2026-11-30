@@ -491,7 +491,6 @@ export default function ColorPickerPage() {
       <PageHeader
         title="Color Picker"
         description="Allows users to select a brand or theme colour from a curated palette or a custom hex value. Includes the accessibleForeground algorithm to ensure legible text on any chosen colour."
-        badge="New"
       />
 
       <section className="mb-12">

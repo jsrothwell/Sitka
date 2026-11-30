@@ -137,7 +137,6 @@ export default function ShareCardPage() {
     <div>
       <PageHeader
         title="Share Card"
-        badge="New"
         description="A fixed-size, branded image summarizing an achievement, offered at the moment of celebration and built only from aggregate numbers — so it's safe to post publicly without editing. Turns a private milestone into organic word of mouth without exposing anyone's data."
       />
       <SourceNote

@@ -218,7 +218,6 @@ export default function MapOverlaysPage() {
     <div>
       <PageHeader
         title="Map Overlays"
-        badge="New"
         description="How to layer controls over a full-bleed map: two fixed slots (top and bottom) whose contents change with the task phase, one glass material for every floating surface, and sheets that leave the map usable behind them. For wayfinding, parking, delivery tracking, store finders — any screen where the map is the content."
       />
       <SourceNote

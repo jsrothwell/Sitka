@@ -396,7 +396,6 @@ export default function AlluvialChartPage() {
       <PageHeader
         title="Alluvial / Sankey Flow"
         description="A multi-source ribbon chart for visualising volume flowing through sequential stages — reference implementation from JobFlo's 'The JobFlo' analytics chart, which tracks applications by source through Applied → Interview → Offer."
-        badge="New"
       />
 
       <section className="mb-12">

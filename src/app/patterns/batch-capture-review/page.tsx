@@ -178,7 +178,6 @@ export default function BatchCaptureReviewPage() {
     <div>
       <PageHeader
         title="Batch Capture Review"
-        badge="New"
         description="One capture, many detections, one confirmation. When a photo, scan, or pasted document yields several items at once, show a numbered checklist tied back to the source, let lookups resolve row by row, and let the user fix or exclude anything before a single item is saved."
       />
       <SourceNote
