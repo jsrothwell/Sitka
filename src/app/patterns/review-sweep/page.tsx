@@ -192,7 +192,7 @@ export default function ReviewSweepPage() {
         badge="New"
         description="A short, guided pass through everything that needs a decision — overdue follow-ups, stale items, upcoming deadlines — where every row resolves with one tap. Turns passive alerts into a recurring habit that keeps the underlying data honest."
       />
-      <SourceNote sources={[{ app: "JobFlo", file: "Shared/Views/WeeklyReviewSheet.swift" }]} />
+      <SourceNote sources={[{ app: "JobFlo", file: "Shared/Views/WeeklyReviewSheet.swift" }, { app: "TalentFlo", file: "Features/Pulse/PulseView.swift" }]} />
 
       <PreviewSection>
         <div className="mx-auto max-w-sm rounded-xl border border-[rgb(var(--border))] bg-[rgb(var(--surface))] p-5">
@@ -288,6 +288,24 @@ export default function ReviewSweepPage() {
             ["Footer", "One sentence explaining what each action does to the data (“resets the 14-day clock”), so the consequence is never a surprise."],
             ["Upcoming section", "Optional. Read-only list of things coming up (interviews in the next 7 days) for context, with no actions."],
             ["Empty state", "“Nothing is waiting on a follow-up.” plus a tally of what was done this session. The empty state is the reward."],
+          ]}
+        />
+      </DocSection>
+
+      <DocSection
+        title="Variant: threshold dashboard"
+        intro="A standing screen instead of a session: everything past a chosen age, with one action per row. Generalized from TalentFlo's Pulse tab."
+      >
+        <DocTable
+          headers={["Part", "Rule"]}
+          rows={[
+            ["Stat tiles", "Three or four counts across the top (“Actively looking”, “Cold 30+ days”, “Touched this week”). Each one is also a list below it."],
+            ["Threshold control", "A segmented button with the count in each option (“30+ days · 12”, “60+ days · 5”, “90+ days · 2”), so the user sees the size of each list before choosing it."],
+            ["Row", "Avatar, name, one line of context, and the age right-aligned in tabular digits. The age turns --status-warning-text once it passes the row's own threshold."],
+            ["Never logged", "Rows with no recorded contact say “Never logged” instead of a huge number of days, and sort first."],
+            ["One action", "A trailing icon button that logs a check-in prefilled for this person (“Log check-in with Maya Chen”). Logging resets the age, so the row leaves the list."],
+            ["Exclusions", "Records that shouldn't be nudged (placed, do-not-contact) never appear, whatever their age."],
+            ["Empty state", "Positive and specific: “Everyone's been contacted in the last 30 days.” in --status-success-text."],
           ]}
         />
       </DocSection>
