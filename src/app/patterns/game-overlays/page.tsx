@@ -151,7 +151,6 @@ export default function GameOverlaysPage() {
     <div>
       <PageHeader
         title="Game Overlays"
-        badge="New"
         description="Themed menus, debrief panels and purchase offers for games. Covers the rules that still apply when a game's art direction replaces the design system: overlays must not look like system alerts, light effects must be photosensitivity-safe, and stylized text actions still need 44pt targets."
       />
       <SourceNote

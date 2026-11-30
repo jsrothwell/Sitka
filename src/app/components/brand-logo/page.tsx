@@ -181,7 +181,6 @@ export default function BrandLogoPage() {
       <PageHeader
         title="Brand Logo"
         description="A URL image → icon → initials fallback chain for external entities — job sources, integrations, and companies — where a reliable logo isn't guaranteed at render time."
-        badge="New"
       />
 
       {/* Preview */}

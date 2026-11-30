@@ -159,7 +159,6 @@ export default function CommunityReportsPage() {
     <div>
       <PageHeader
         title="Community Report & Confirm"
-        badge="New"
         description="A two-part loop for crowdsourced data: a one-tap report picker sized for glanceable use, and a 'still there?' confirmation card that asks the next person to verify. Together they keep shared reports fresh without anyone typing."
       />
       <SourceNote

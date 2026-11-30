@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- "New" tags now mark only what shipped in the latest release (Fit Check, Record Handoff, Description List). Tags on 85 sidebar items and 33 page headers from 1.12.0 and earlier are removed. Visual baselines are updated for the 6 component pages whose screenshots changed.
+
 ## [1.14.0] - 2026-11-29
 
 Pattern pass over TalentFlo (one new component, two new patterns, two updates) and the green accent in `tokens.json`. Full findings in `docs/audits/TALENTFLO_AUDIT_2026-11-29.md`.

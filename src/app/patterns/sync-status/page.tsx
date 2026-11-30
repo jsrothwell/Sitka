@@ -163,7 +163,6 @@ export default function SyncStatusPage() {
     <div>
       <PageHeader
         title="Sync Status"
-        badge="New"
         description="A single indicator for background sync in two densities — icon-only for toolbars, icon + label for settings — backed by an explicit 'stalled' state and a troubleshooting path that ends in a previewable diagnostic report. For any local-first app that syncs through iCloud, Wi-Fi peers, or a server."
       />
       <SourceNote

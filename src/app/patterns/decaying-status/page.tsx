@@ -177,7 +177,6 @@ export default function DecayingStatusPage() {
     <div>
       <PageHeader
         title="Decaying Status"
-        badge="New"
         description="A status that loses confidence over time instead of flipping instantly. Built for crowdsourced or sensor signals that go stale — a reported-taken parking block, a 'still in stock' report, a last-seen presence dot — where showing old data at full strength would mislead."
       />
       <SourceNote

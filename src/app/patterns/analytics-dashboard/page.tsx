@@ -343,7 +343,6 @@ export default function AnalyticsDashboardPage() {
       <PageHeader
         title="Analytics Dashboard"
         description="A pattern for composing KPI tiles, charts, and tables into a cohesive analytics screen with a sticky time-range header. Mirrors Warren's InsightsView and JobFlo's AnalyticsView."
-        badge="New"
       />
 
       <section className="mb-12">

@@ -486,7 +486,6 @@ export default function BurnTrajectoryPage() {
       <PageHeader
         title="Burn / Budget Trajectory"
         description="A financial forecasting chart showing historical spend, projected burn rate, and budget ceiling. Reference implementation from Warren's BurnTrajectoryChart."
-        badge="New"
       />
 
       <section className="mb-12">

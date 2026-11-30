@@ -110,7 +110,6 @@ export default function RatingPromptPage() {
     <div>
       <PageHeader
         title="Rating Prompt Moments"
-        badge="New"
         description="When to ask for an App Store rating: only right after a moment of genuine success that happened during this session, at most once per version, and never near friction. Small rules, measurable effect on rating quality."
       />
       <SourceNote

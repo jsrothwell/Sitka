@@ -468,7 +468,6 @@ export default function GanttPage() {
       <PageHeader
         title="Gantt / Timeline"
         description="A horizontal timeline chart for visualising project schedules, milestones, and resource assignments across time. Reference implementation from Warren."
-        badge="New"
       />
 
       <section className="mb-12">

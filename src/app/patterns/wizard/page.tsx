@@ -369,7 +369,6 @@ export default function WizardPage() {
     <div>
       <PageHeader
         title="Multi-step Wizard"
-        badge="New"
         description="A linear flow that breaks a complex task into discrete, completable steps. Each step is validated before advancing. Users can navigate back to completed steps."
       />
 

@@ -149,7 +149,6 @@ export default function CommandPalettePage() {
     <div>
       <PageHeader
         title="Command Palette"
-        badge="New"
         description="A full-screen search overlay surfacing all navigation destinations. Triggered by ⌘K and dismissed by Escape or backdrop click."
       />
 

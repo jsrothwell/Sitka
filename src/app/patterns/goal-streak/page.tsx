@@ -394,7 +394,6 @@ export default function GoalStreakPage() {
       <PageHeader
         title="Goal & Streak"
         description="A gamified progress tracker combining a weekly goal progress bar with streak counters. Composes Progress Bar, Avatar, and Badge. Reference: JobFlo's MacGoalStreakCard."
-        badge="New"
       />
 
       <section className="mb-12">

@@ -180,7 +180,6 @@ export default function CapacityRunwayPage() {
     <div>
       <PageHeader
         title="Capacity & Runway"
-        badge="New"
         description="A personal bandwidth control centre: a gauge of hours booked against a weekly target (with an overflow ring past 100%), a stacked bar showing who the week belongs to, and 30/60/90-day runway tiles warning when contracts roll off. For freelancers, fractional executives, and anyone selling their own time."
       />
       <SourceNote

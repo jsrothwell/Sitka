@@ -519,7 +519,6 @@ export default function InterviewPrepPage() {
       <PageHeader
         title="Interview Prep Hub"
         description="On-device AI streaming that generates a focused preparation guide for each interview round — topics to review, likely questions with answer guidance, and round-specific tips. Powered by the Foundation Models framework (iOS 26+). Pro feature."
-        badge="New"
       />
 
       {/* Preview */}
